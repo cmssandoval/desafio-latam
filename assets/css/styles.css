@@ -1,0 +1,183 @@
+:root {
+    /* Declaración y asignación de variables */
+
+    /* Colores */
+    --White:            #FFF;
+    --Platinum:         #E8EBE4;
+    --Gray:             #BEC1BB;
+
+    --Blue-Bell:        #A491D2;
+    --Soap:             #CDC3E6;
+    --Pale-Lavender:    #D4DCFF;
+
+    --Dark-Jungle:      #1B1F21;
+    --Outer-Space:      #444749;
+    --Old-Silver:       #828485;
+
+    /* Tamaños */
+    --large:    45px;
+    --medium:   16px;
+    --small:    14px;
+    --x-small:  10px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+}
+
+.side-menu {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    flex: 0 0 20%;
+}
+
+.user-status {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 2px;
+    padding-left: 20px;
+    border: 1px solid var(--Old-Silver);
+}
+
+.user-data {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 10px;
+}
+
+.avatar {
+    width: 35px;
+    height: 35px;
+    object-fit: cover;
+    border-radius: 100%;
+    border: 1.5px solid var(--Old-Silver);
+}    
+
+.user-data .user-data-text p:first-child {
+    font-family: "Roboto", sans-serif;
+    font-size: var(--medium);
+    font-weight: 400;
+    padding-left: 2px;
+    color: var(--Dark-Jungle);
+}
+
+.user-data-text p:last-child {
+    font-family: "Open Sans", sans-serif;
+    font-size: var(--x-small);
+    font-weight: 400;
+    color: var(--Outer-Space);
+}
+
+.user-icons {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding-right: 20px;
+    color: var(--Old-Silver);
+}
+
+.user-icons i {
+    text-align: center;
+}
+
+.new-chat {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid var(--Old-Silver);
+}
+
+.new-chat button {
+    border: 0;
+    padding: 10px;
+    margin: 30px;
+    margin-top: 35px;
+    margin-bottom: 35px;
+    font-size: 15px;
+    width: 165px;
+    color: var(--White);
+    background-color: var(--Blue-Bell);
+}
+
+button:hover {
+    background-color: var(--Soap);
+}
+
+button:focus {
+    background-color: var(--Gray);
+}
+
+.contacts {
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 1;
+}
+
+.contact {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 20px;
+    padding: 12px;
+    padding-left: 25px;
+    border: 1px solid var(--Old-Silver);
+}
+
+.contact-avatar {
+    width: 46px;
+    height: 46px;
+    object-fit: cover;
+    border-radius: 100%;
+    border: 1.5px solid var(--Old-Silver);
+}
+
+.contact-data-text p:first-child {
+    font-family: "Roboto", sans-serif;
+    font-size: var(--medium);
+    font-weight: 400;
+    color: var(--Dark-Jungle);
+}
+
+.contact-data-text p:last-child {
+    font-family: "Open Sans", sans-serif;
+    font-size: var(--small);
+    font-weight: 400;
+    color: var(--Dark-Jungle);
+}
+
+main {
+    display: flex;
+    flex: 0 0 80%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: "Roboto", sans-serif;
+    text-align: center;
+    color: var(--Dark-Jungle);
+}
+
+main img {
+    width: 250px;
+    border-radius: 5%;
+    margin: 20px;
+}
+
+.main-text h1 {
+    font-size: var(--large);
+    font-weight: 400;
+}
+
+.main-text p {
+    font-size: var(--medium);
+    font-weight: 400;
+}
