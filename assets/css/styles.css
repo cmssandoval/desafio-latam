@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    /* Layout con CSS Grid y grid-template-areas */
+    display: grid;
+    grid-template-columns: 2fr 7fr;
+    grid-template-rows: 65px 1fr 55px;
+    grid-template-areas: 
+        "a a"
+        "b c"
+        "d d"
+    ;
+    min-height: 100vh;
+    width: 100%;
+    max-width: 100vw;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-color:azure;
+    overflow-x: clip;
+}
+
+.flex {
+    display: flex;
+}
+
+.center-align {
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.navbar {
+    background-color: cornflowerblue;
+    grid-area: a;
+    width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.aside-bar {
+    /* Uso de Flexbox para la barra lateral */
+    flex-direction: column;
+    background-color:rgb(186, 245, 245);
+    grid-area: b;
+    padding: 20px;
+    position: static;
+}
+.categorias {
+    flex-direction: column;
+}
+
+.aside-bar h3 {
+    padding-top: 5px;
+    padding-bottom: 15px;
+    font-size: 24px;
+}
+
+.categorias p {
+    padding-top: 8px;
+    font-size: 18px;
+}
+
+.cat-item {
+    justify-content: flex-start;
+    gap: 8px;
+}
+
+.cat-item p:last-child {
+    color: gray;
+}
+
+.main-cont {
+    background-color:azure;
+    grid-area: c;
+    min-width: 0;
+}
+
+.main-titles {
+    background-color: rgb(231, 180, 156);
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+.main-cont h2 {
+    text-align: center;
+    font-size: 30px;
+}
+
+.cards {
+    /* Grilla de productos con CSS Grid */
+    display: grid;
+    padding: 25px;
+    gap: 15px;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+.card {
+    /* Uso de Flexbox para la construcción de Cards */
+    flex-direction: column;
+    justify-self: center;
+    background-color:white;
+    width: 100%;
+    max-width: 200px;
+}
+
+.card-img {
+    height: 200px;
+    width: 200px;
+}
+
+.card-img img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.card-text {
+    padding: 10px;
+}
+
+.card-text p {
+    padding: 8px;
+}
+
+.card-button {
+    background-color: cornflowerblue;
+    color:azure;
+    border: none;
+    height: 2.3em;
+    width: 100%;
+}
+
+.pie-pag {
+    background-color:cornflowerblue;
+    grid-area: d;
+    width: 100%;
+}
