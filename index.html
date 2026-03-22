@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta 
+            name="viewport"
+            content="width=device-width, initial-scale=1.0"
+        >
+        <title>Todo List</title>
+        <link 
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+            crossorigin="anonymous"
+        >
+        <link
+            rel="stylesheet"
+            href="./assets/css/styles.css"
+        >
+    </head>
+
+    <body>
+        <main class="p-3 pe-4">
+           <h1 class="fw-bold">Todo List</h1><hr>
+           <div>
+                <label class="ps-1 pb-1" for="input-tareas">
+                    Nueva tarea
+                </label><br>
+                <div class="d-flex gap-2">
+                    <input id="input-tareas" class="form-control" type="text" placeholder="Ingrese una tarea">
+                    <button id="boton-agregar" class="btn btn-success">Agregar</button>
+                </div>
+                <div class="d-flex p-1 pt-4 container-fluid justify-content-between gap-2">
+                    <div class="p-0 w-50">
+                        <p class="m-0">Total: <span class="fw-bold" id="contador-total-tareas">0</span></p>
+                        <p class="m-0">Realizadas: <span class="fw-bold" id="contador-tareas-realizadas">0</span></p>
+                    </div>
+                    <div class="p-0 w-80 d-flex flex-column container">
+                        <h4 class="fw-bold text-center">Lista de Tareas</h4>
+                        <table class="w-100 text-center">
+                            <thead>
+                               <th class="th-id">ID</th> 
+                               <th class="th-tarea ps-2 text-start">Tarea</th> 
+                               <th></th> 
+                               <th></th> 
+                            </thead>
+                            <tbody id="tabla-tareas">
+
+                            </tbody>
+
+                        </table>
+                        <hr>
+                        <h4 class="fw-bold text-center">Tareas Realizadas</h4>
+                        <table class="w-100 text-center">
+                            <thead>
+                               <th class="th-id">ID</th> 
+                               <th class="th-tarea ps-2 text-start">Tarea</th> 
+                               <th></th> 
+                               <th></th> 
+                            </thead>
+                            <tbody id="tabla-tareas-realizadas">
+
+                            </tbody>
+
+                        </table>
+                    </div>
+                </div>
+           </div>
+        </main>
+
+
+
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+            crossorigin="anonymous"
+        ></script>
+        <script
+            src="./assets/js/scripts.js"
+        ></script>
+    </body>
+</html>
