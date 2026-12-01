@@ -1,0 +1,32 @@
+* {
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+main {
+    min-height: 100vh;
+    background-color: rgb(235, 235, 235);
+}
+
+table th, table tr {
+    padding: 0.25rem;
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+}
+
+.th-id {
+    width: 12%;
+}
+
+.th-tarea {
+    width: 70%;
+}
+
+.realizada {
+    font-style: italic;
+    text-decoration: line-through;
+    color: gray;
+}
