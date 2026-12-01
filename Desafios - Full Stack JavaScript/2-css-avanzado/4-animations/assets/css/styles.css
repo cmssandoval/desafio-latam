@@ -1,0 +1,201 @@
+:root {
+    --accent-color: #B71C1C;
+    --primary-color: #0A1933;
+    --secondary-color: #4A4A4A;
+    --main-background-color: #FFFFFF;
+    --alternative-background-color: #F5F5F5;
+}
+
+body {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr auto;
+    grid-template-areas:
+        "header"
+        "main"
+        "footer";
+    font-family: Roboto, Arial, Helvetica, sans-serif;
+    color: var(--primary-color);
+}
+
+header {
+    grid-area: header;
+}
+
+.nav-brand, .navbar-brand  {
+    background-color: var(--primary-color);
+    color: var(--main-background-color);
+}
+
+.nav-brand, .navbar-brand:hover  {
+    background-color: var(--primary-color);
+    color: var(--accent-color);
+    transition: all 300ms ease;
+}
+
+.nav-menu {
+    background-color: var(--alternative-background-color);
+}
+
+.nav-menu .nav-link {
+    color: var(--primary-color);
+}
+
+.nav-menu .nav-link:hover {
+    color: var(--accent-color);
+    text-shadow: 5px 5px 30px rgba(183, 28, 28, 0.25);
+    font-weight: bold;
+    transform: scale(1.02);
+    transition: all 300ms ease;
+}
+
+main {
+    grid-area: main;
+}
+
+.banner-wrapper {
+    height: 70vh;
+}
+
+.carousel, .carousel-inner, .carousel-item, .carousel-item img {
+    height: 100%;
+}
+
+.carousel-item img {
+    object-fit: cover;
+    object-position: left center;
+    animation: banner-movement 30s infinite alternate; 
+}
+
+@keyframes banner-movement {
+    0% {
+        object-position: 0% 0%;
+    }
+
+    100% {
+        object-position: 100% 100%;
+    }
+}
+
+.banner-overlay::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 1;
+}
+
+.banner-overlay > .container {
+    position: relative;
+    z-index: 2;
+}
+
+.pagination .page-link {
+    background-color: var(--alternative-background-color);
+    color: var(--primary-color);
+}
+
+.pagination .page-link:hover, .pagination .page-item.active .page-link {
+    background-color: var(--accent-color);
+    border-color: var(--accent-color);
+    color: var(--main-background-color);
+}
+
+.pagination .page-link:focus {
+    box-shadow: 0 0 0 0.25rem rgba(183, 28, 28, 0.25);
+}
+
+.card {
+    background-color: var(--alternative-background-color);
+    box-shadow: 2px 2px 20px rgba(0, 0, 0, 0.2); 
+}
+
+.card:hover {
+    transform: scale(1.05);
+    color: var(--main-background-color);
+    background-color: var(--accent-color);
+    box-shadow: 8px 8px 20px rgba(183, 28, 28, 0.5);
+    cursor: pointer;
+    transition: all 300ms ease;
+}
+
+.card-img-top {
+    object-fit: fill;
+    height: 70%;
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    border: none;
+}
+
+.btn-primary:hover {
+    color: var(--accent-color);
+    background-color: var(--main-background-color);
+    transition: background-color 250ms ease;
+}
+
+.btn-primary:active:focus {
+    color: var(--main-background-color);
+    background-color: var(--primary-color);
+}
+
+footer {
+    grid-area: footer;
+    background-color: var(--primary-color);
+}
+
+.footer-link {
+    color:  var(--main-background-color);
+}
+
+.footer-link:hover {
+    color: var(--accent-color);
+    transition: color 300ms ease;
+}
+
+@media screen and (min-width: 576px) {
+    body {
+        grid-template-columns: 300px 1fr;
+        grid-template-rows: 1fr auto;
+        grid-template-areas:
+            "header main"
+            "footer main";
+        }
+        
+    header, footer {
+        align-self: start;
+    }
+
+    header {
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        height: 100%;
+    }
+
+    header nav:last-child {
+        align-items: flex-start;
+        height: 100%;
+    }
+
+    header nav:last-child .navbar-nav {
+        flex-direction: column !important; 
+        align-items: flex-start;
+        gap: 0.5rem;
+    }
+
+    header nav:last-child .nav-link {
+        padding-left: 0;
+    } 
+
+    .nav-menu {
+        font-size: large;
+        padding-top: 1.5em;
+    }
+    
+    main {
+        min-height: 100vh;
+    }
+}
