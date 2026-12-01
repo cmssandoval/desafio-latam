@@ -1,0 +1,58 @@
+* {
+  font-family: "Roboto", sans-serif;
+}
+
+.navbar {
+    flex-wrap: inherit;
+    font-weight: 300;
+}
+
+.navbar-nav .nav-link {
+    padding-right: 1.5rem;
+    padding-left: 1.5rem;
+}
+
+.card-title {
+    color: #212529;
+    font-size: clamp(1.3rem, 2.2vw, 1.45rem);
+    line-height: 1.25;
+    font-weight: 300;
+}
+
+.card-body p {
+    margin-bottom: 0px;
+    font-size: clamp(1rem, 1.6vw, 1rem);
+    font-weight: 300;
+}
+
+.precio p:first-child {
+    font-size: clamp(0.9rem, 2vw, 1.1rem);
+    font-weight: 300;
+}
+
+.precio p:nth-child(2) {
+    font-size: clamp(1.2rem, 2.5vw, 1.4rem);
+    font-weight: 500;
+}
+
+.form-control {
+    font-size: clamp(1rem, 1vw, 1rem);
+    font-weight: 300;
+}
+
+legend {
+    font-size: clamp(1.5rem, 2.2vw, 1.8rem);
+    font-weight: 500;
+}
+
+footer {
+    color: #707070;
+    font-size: 1.2rem;
+    font-weight: 300;
+}
+
+footer img {
+    width: 120px;
+    max-width: 40%;
+    height: auto;
+}

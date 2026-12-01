@@ -1,0 +1,108 @@
+/* Estilo familia y color de fuente a todo el documento */
+* {
+    font-family: "Raleway", sans-serif;
+    color: #ffffff;
+}
+
+/* Color de fondo y barra de deslizamiento horizontal ocultada */
+body {
+    background-color: black;
+    overflow-x: hidden;
+}
+
+/* Estilo del header */
+.header h1 {
+    margin: 10px;
+    width: 100%;
+    font-size: 300%;
+    font-weight: 450;
+    text-align: center;
+}
+
+.header img {
+    width: 100%;
+}
+
+/* Propiedad "display:flex" para múltiples contenedores */
+.main, .caracteristicas, .galeria-imagenes {
+    display: flex;
+}
+
+/* Estilo del main */
+.main {
+    padding: 1em;
+    align-items: center;
+    justify-content: center;
+    gap: 2%;
+}
+
+.main-parrafos {
+    margin: 1em;
+    margin-left: 10%;
+    margin-right: 11%;
+    font-size: 16px;
+    font-weight: 200;
+}
+
+.main-imagen {
+    margin: 2em;
+    margin-bottom: 3%;
+    margin-right: 8%;
+    width: 100em;
+}
+
+.main-imagen img {
+    width: 100%;
+}
+
+/* Estilo del section características y sus elementos hijos */
+.section-caracteristicas {
+    padding: 2em;
+    padding-bottom: 3em;
+    background-color: #1E1A13;
+    text-align: center;
+}
+
+.section-caracteristicas h2 {
+    margin: 2%;
+    margin-bottom: 1em;
+    font-size: 230%;
+    font-weight: 500;
+}
+
+.caracteristicas {
+    font-size: 14px;
+    align-items: center;
+    justify-content: center;
+    gap: 2em;
+}
+
+.caracteristicas div {
+    width: 300px;
+}
+
+.caracteristicas div p {
+    font-size: 180%;
+    font-weight: 300;
+}
+
+/* Estilo de la galería de imágenes */
+.galeria-imagenes {
+    margin: 12%;
+    margin-top: 5%;
+    margin-bottom: 5%;
+    justify-content: center;
+    gap: 2%;
+}
+
+.galeria-imagenes img {
+    width: 100%;
+}
+
+/* Estilo del footer */
+.footer {
+    padding: 0.5em;
+    font-size: 120%;
+    background-color: #1E1A13;
+    text-align: center;
+}
