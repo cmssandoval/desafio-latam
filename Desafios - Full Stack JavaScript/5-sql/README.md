@@ -11,8 +11,8 @@
     - consultas cruzadas (JOINS)
     - modelo e integridad de datos
 
-- Los desafíos fueron resueltos en archivos `.sql`, `.pdf` y videos, los cuales adjuntaré posteriormente a este directorio y archivo.
-
-### Adición Pendiente
-
-- La adición de este archivo está pendiente porque se hará mediante merge de los repositorios en GitHub para mantener un único historial y eliminar los repositorios individuales.
+## Desafíos
+- [**Desafío 1**](./desafio-1.sql): Introducción a bases de datos y tablas
+- [**Desafío 2**](./desafio-2.sql): Consultas agrupadas
+- [**Desafío 3**](./desafio-3.sql): Consultas en múltiples tablas
+- [**Desafío 4**](./desafio-4.sql): Modelo e integridad de datos
