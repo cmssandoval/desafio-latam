@@ -1,0 +1,65 @@
+body {
+  --sb-track-color: #212529;
+  --sb-thumb-color: rgba(255, 193, 7, 0.95);
+  --sb-size: 12px;
+}
+
+body::-webkit-scrollbar {
+  width: var(--sb-size);
+}
+
+body::-webkit-scrollbar-track {
+  background: var(--sb-track-color);
+}
+
+body::-webkit-scrollbar-thumb {
+  background: var(--sb-thumb-color);
+  border-radius: 5px;
+}
+
+@supports not selector(::-webkit-scrollbar) {
+  body {
+      scrollbar-color: var(--sb-thumb-color)
+                     var(--sb-track-color);
+  }
+}
+
+p {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.fetch-status {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  text-align: center;
+  margin-top: 5rem;
+}
+
+.fetch-status h1 {
+    font-weight: bold;
+}
+
+.fetch-error {
+    color: red
+}
+
+.loader {
+  width: 60px;
+  aspect-ratio: 4;
+  --gradient: no-repeat radial-gradient(circle closest-side,#000 90%,#0000);
+  background: 
+    var(--gradient) 0%   50%,
+    var(--gradient) 50%  50%,
+    var(--gradient) 100% 50%;
+  background-size: calc(100%/3) 100%;
+  animation: loader 1s infinite linear;
+}
+@keyframes loader {
+    33%{background-size:calc(100%/3) 0%  ,calc(100%/3) 100%,calc(100%/3) 100%}
+    50%{background-size:calc(100%/3) 100%,calc(100%/3) 0%  ,calc(100%/3) 100%}
+    66%{background-size:calc(100%/3) 100%,calc(100%/3) 100%,calc(100%/3) 0%  }
+}
